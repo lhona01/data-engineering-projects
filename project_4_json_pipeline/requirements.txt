@@ -1,5 +1,7 @@
 pandas
 json
+ijson
+itertools
 sqlalchemy
 psycopg2-binary
 python-dotenv

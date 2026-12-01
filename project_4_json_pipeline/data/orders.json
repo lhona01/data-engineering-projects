@@ -1,19 +1,3450 @@
 [
-    {
-        "order_id": 1,
-        "customer_name": "Alice",
-        "order_date": "2025-01-10",
-        "items": [
-            {"product": "Laptop", "price": 1200},
-            {"product": "Mouse", "price": 25}
-        ]
-    },
-    {
-        "order_id": 2,
-        "customer_name": "Bob",
-        "order_date": "2025-01-11",
-        "items": [
-            {"product": "Phone", "price": 800}
-        ]
-    }
+  {
+    "order_id": 1,
+    "customer_name": "Isabel",
+    "order_date": "2025-05-06",
+    "items": [
+      {
+        "product": "Laptop",
+        "price": 1028
+      }
+    ]
+  },
+  {
+    "order_id": 2,
+    "customer_name": "Carla",
+    "order_date": "2025-10-30",
+    "items": [
+      {
+        "product": "Mouse",
+        "price": 37
+      },
+      {
+        "product": "Phone Stand",
+        "price": 11
+      }
+    ]
+  },
+  {
+    "order_id": 3,
+    "customer_name": "Grace",
+    "order_date": "2025-04-30",
+    "items": [
+      {
+        "product": "Mouse",
+        "price": 42
+      }
+    ]
+  },
+  {
+    "order_id": 4,
+    "customer_name": "Grace",
+    "order_date": "2025-11-29",
+    "items": [
+      {
+        "product": "Phone Stand",
+        "price": 32
+      }
+    ]
+  },
+  {
+    "order_id": 5,
+    "customer_name": "Alice",
+    "order_date": "2025-03-23",
+    "items": [
+      {
+        "product": "Monitor",
+        "price": 477
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 47
+      },
+      {
+        "product": "Headphones",
+        "price": 204
+      },
+      {
+        "product": "USB Hub",
+        "price": 32
+      }
+    ]
+  },
+  {
+    "order_id": 6,
+    "customer_name": "David",
+    "order_date": "2025-02-17",
+    "items": [
+      {
+        "product": "Monitor",
+        "price": 314
+      },
+      {
+        "product": "Webcam",
+        "price": 52
+      }
+    ]
+  },
+  {
+    "order_id": 7,
+    "customer_name": "Olivia",
+    "order_date": "2025-10-02",
+    "items": [
+      {
+        "product": "Webcam",
+        "price": 55
+      },
+      {
+        "product": "Headphones",
+        "price": 223
+      },
+      {
+        "product": "Laptop",
+        "price": 880
+      }
+    ]
+  },
+  {
+    "order_id": 8,
+    "customer_name": "Carla",
+    "order_date": "2025-01-24",
+    "items": [
+      {
+        "product": "External SSD",
+        "price": 229
+      },
+      {
+        "product": "Webcam",
+        "price": 69
+      },
+      {
+        "product": "Monitor",
+        "price": 515
+      }
+    ]
+  },
+  {
+    "order_id": 9,
+    "customer_name": "Maya",
+    "order_date": "2025-05-23",
+    "items": [
+      {
+        "product": "Mouse",
+        "price": 39
+      },
+      {
+        "product": "Monitor",
+        "price": 445
+      },
+      {
+        "product": "External SSD",
+        "price": 153
+      }
+    ]
+  },
+  {
+    "order_id": 10,
+    "customer_name": "Grace",
+    "order_date": "2025-12-10",
+    "items": [
+      {
+        "product": "Webcam",
+        "price": 74
+      },
+      {
+        "product": "External SSD",
+        "price": 239
+      }
+    ]
+  },
+  {
+    "order_id": 11,
+    "customer_name": "Farid",
+    "order_date": "2025-10-01",
+    "items": [
+      {
+        "product": "External SSD",
+        "price": 246
+      }
+    ]
+  },
+  {
+    "order_id": 12,
+    "customer_name": "Maya",
+    "order_date": "2025-05-19",
+    "items": [
+      {
+        "product": "Keyboard",
+        "price": 143
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 60
+      }
+    ]
+  },
+  {
+    "order_id": 13,
+    "customer_name": "Hiro",
+    "order_date": "2025-01-17",
+    "items": [
+      {
+        "product": "Webcam",
+        "price": 143
+      },
+      {
+        "product": "Laptop",
+        "price": 1123
+      }
+    ]
+  },
+  {
+    "order_id": 14,
+    "customer_name": "Katya",
+    "order_date": "2025-04-19",
+    "items": [
+      {
+        "product": "Headphones",
+        "price": 285
+      },
+      {
+        "product": "Mouse",
+        "price": 35
+      },
+      {
+        "product": "Monitor",
+        "price": 572
+      },
+      {
+        "product": "External SSD",
+        "price": 224
+      }
+    ]
+  },
+  {
+    "order_id": 15,
+    "customer_name": "Isabel",
+    "order_date": "2025-10-27",
+    "items": [
+      {
+        "product": "Keyboard",
+        "price": 79
+      },
+      {
+        "product": "Headphones",
+        "price": 234
+      },
+      {
+        "product": "External SSD",
+        "price": 152
+      },
+      {
+        "product": "Mouse",
+        "price": 24
+      }
+    ]
+  },
+  {
+    "order_id": 16,
+    "customer_name": "Carla",
+    "order_date": "2025-01-25",
+    "items": [
+      {
+        "product": "Phone Stand",
+        "price": 37
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 27
+      }
+    ]
+  },
+  {
+    "order_id": 17,
+    "customer_name": "Carla",
+    "order_date": "2025-07-17",
+    "items": [
+      {
+        "product": "Keyboard",
+        "price": 73
+      },
+      {
+        "product": "USB Hub",
+        "price": 53
+      }
+    ]
+  },
+  {
+    "order_id": 18,
+    "customer_name": "David",
+    "order_date": "2025-12-16",
+    "items": [
+      {
+        "product": "Phone Stand",
+        "price": 38
+      },
+      {
+        "product": "Headphones",
+        "price": 166
+      },
+      {
+        "product": "Laptop",
+        "price": 1587
+      },
+      {
+        "product": "Webcam",
+        "price": 122
+      }
+    ]
+  },
+  {
+    "order_id": 19,
+    "customer_name": "Farid",
+    "order_date": "2025-08-21",
+    "items": [
+      {
+        "product": "Mouse",
+        "price": 10
+      },
+      {
+        "product": "Headphones",
+        "price": 164
+      },
+      {
+        "product": "USB Hub",
+        "price": 47
+      }
+    ]
+  },
+  {
+    "order_id": 20,
+    "customer_name": "Jamal",
+    "order_date": "2025-11-24",
+    "items": [
+      {
+        "product": "Phone Stand",
+        "price": 26
+      },
+      {
+        "product": "Mouse",
+        "price": 48
+      }
+    ]
+  },
+  {
+    "order_id": 21,
+    "customer_name": "Farid",
+    "order_date": "2025-10-04",
+    "items": [
+      {
+        "product": "Keyboard",
+        "price": 147
+      },
+      {
+        "product": "Webcam",
+        "price": 139
+      }
+    ]
+  },
+  {
+    "order_id": 22,
+    "customer_name": "Katya",
+    "order_date": "2025-09-08",
+    "items": [
+      {
+        "product": "External SSD",
+        "price": 64
+      }
+    ]
+  },
+  {
+    "order_id": 23,
+    "customer_name": "Jamal",
+    "order_date": "2025-05-03",
+    "items": [
+      {
+        "product": "Webcam",
+        "price": 47
+      }
+    ]
+  },
+  {
+    "order_id": 24,
+    "customer_name": "Carla",
+    "order_date": "2025-09-06",
+    "items": [
+      {
+        "product": "External SSD",
+        "price": 77
+      },
+      {
+        "product": "Mouse",
+        "price": 58
+      }
+    ]
+  },
+  {
+    "order_id": 25,
+    "customer_name": "Farid",
+    "order_date": "2025-05-16",
+    "items": [
+      {
+        "product": "Keyboard",
+        "price": 92
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 75
+      }
+    ]
+  },
+  {
+    "order_id": 26,
+    "customer_name": "Jamal",
+    "order_date": "2025-07-24",
+    "items": [
+      {
+        "product": "Monitor",
+        "price": 463
+      },
+      {
+        "product": "Phone Stand",
+        "price": 30
+      },
+      {
+        "product": "External SSD",
+        "price": 155
+      },
+      {
+        "product": "Webcam",
+        "price": 96
+      }
+    ]
+  },
+  {
+    "order_id": 27,
+    "customer_name": "Katya",
+    "order_date": "2025-01-11",
+    "items": [
+      {
+        "product": "Mouse",
+        "price": 47
+      },
+      {
+        "product": "Monitor",
+        "price": 403
+      },
+      {
+        "product": "Phone Stand",
+        "price": 17
+      },
+      {
+        "product": "Laptop",
+        "price": 1402
+      }
+    ]
+  },
+  {
+    "order_id": 28,
+    "customer_name": "Bob",
+    "order_date": "2025-04-28",
+    "items": [
+      {
+        "product": "Laptop",
+        "price": 869
+      },
+      {
+        "product": "Mouse",
+        "price": 12
+      }
+    ]
+  },
+  {
+    "order_id": 29,
+    "customer_name": "Isabel",
+    "order_date": "2025-12-09",
+    "items": [
+      {
+        "product": "Mouse",
+        "price": 41
+      },
+      {
+        "product": "Phone Stand",
+        "price": 16
+      },
+      {
+        "product": "Monitor",
+        "price": 396
+      }
+    ]
+  },
+  {
+    "order_id": 30,
+    "customer_name": "Hiro",
+    "order_date": "2025-08-31",
+    "items": [
+      {
+        "product": "External SSD",
+        "price": 164
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 32
+      }
+    ]
+  },
+  {
+    "order_id": 31,
+    "customer_name": "Noah",
+    "order_date": "2025-07-01",
+    "items": [
+      {
+        "product": "Mouse",
+        "price": 37
+      }
+    ]
+  },
+  {
+    "order_id": 32,
+    "customer_name": "Maya",
+    "order_date": "2025-06-23",
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "price": 71
+      },
+      {
+        "product": "Laptop",
+        "price": 1682
+      },
+      {
+        "product": "Mouse",
+        "price": 16
+      },
+      {
+        "product": "Phone Stand",
+        "price": 17
+      }
+    ]
+  },
+  {
+    "order_id": 33,
+    "customer_name": "Olivia",
+    "order_date": "2025-03-13",
+    "items": [
+      {
+        "product": "Monitor",
+        "price": 336
+      },
+      {
+        "product": "Phone Stand",
+        "price": 15
+      }
+    ]
+  },
+  {
+    "order_id": 34,
+    "customer_name": "Olivia",
+    "order_date": "2025-10-09",
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "price": 26
+      },
+      {
+        "product": "Monitor",
+        "price": 145
+      },
+      {
+        "product": "Mouse",
+        "price": 51
+      }
+    ]
+  },
+  {
+    "order_id": 35,
+    "customer_name": "Hiro",
+    "order_date": "2025-03-27",
+    "items": [
+      {
+        "product": "Mouse",
+        "price": 36
+      }
+    ]
+  },
+  {
+    "order_id": 36,
+    "customer_name": "Farid",
+    "order_date": "2025-07-14",
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "price": 20
+      },
+      {
+        "product": "Monitor",
+        "price": 319
+      },
+      {
+        "product": "USB Hub",
+        "price": 31
+      },
+      {
+        "product": "Laptop",
+        "price": 1748
+      }
+    ]
+  },
+  {
+    "order_id": 37,
+    "customer_name": "Grace",
+    "order_date": "2025-06-01",
+    "items": [
+      {
+        "product": "Headphones",
+        "price": 141
+      },
+      {
+        "product": "USB Hub",
+        "price": 18
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 57
+      },
+      {
+        "product": "Mouse",
+        "price": 57
+      }
+    ]
+  },
+  {
+    "order_id": 38,
+    "customer_name": "Bob",
+    "order_date": "2025-01-26",
+    "items": [
+      {
+        "product": "Webcam",
+        "price": 114
+      }
+    ]
+  },
+  {
+    "order_id": 39,
+    "customer_name": "Carla",
+    "order_date": "2025-04-06",
+    "items": [
+      {
+        "product": "Phone Stand",
+        "price": 12
+      },
+      {
+        "product": "External SSD",
+        "price": 212
+      },
+      {
+        "product": "Keyboard",
+        "price": 33
+      },
+      {
+        "product": "Laptop",
+        "price": 1491
+      }
+    ]
+  },
+  {
+    "order_id": 40,
+    "customer_name": "Hiro",
+    "order_date": "2025-10-24",
+    "items": [
+      {
+        "product": "USB Hub",
+        "price": 53
+      },
+      {
+        "product": "Mouse",
+        "price": 12
+      }
+    ]
+  },
+  {
+    "order_id": 41,
+    "customer_name": "Katya",
+    "order_date": "2025-05-14",
+    "items": [
+      {
+        "product": "USB Hub",
+        "price": 28
+      }
+    ]
+  },
+  {
+    "order_id": 42,
+    "customer_name": "Elena",
+    "order_date": "2025-12-10",
+    "items": [
+      {
+        "product": "Monitor",
+        "price": 450
+      },
+      {
+        "product": "Headphones",
+        "price": 183
+      },
+      {
+        "product": "USB Hub",
+        "price": 44
+      }
+    ]
+  },
+  {
+    "order_id": 43,
+    "customer_name": "David",
+    "order_date": "2025-02-07",
+    "items": [
+      {
+        "product": "Mouse",
+        "price": 44
+      },
+      {
+        "product": "Laptop",
+        "price": 1018
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 52
+      }
+    ]
+  },
+  {
+    "order_id": 44,
+    "customer_name": "Hiro",
+    "order_date": "2025-07-09",
+    "items": [
+      {
+        "product": "Keyboard",
+        "price": 61
+      },
+      {
+        "product": "Webcam",
+        "price": 60
+      },
+      {
+        "product": "Mouse",
+        "price": 38
+      }
+    ]
+  },
+  {
+    "order_id": 45,
+    "customer_name": "Jamal",
+    "order_date": "2025-12-06",
+    "items": [
+      {
+        "product": "External SSD",
+        "price": 86
+      },
+      {
+        "product": "Phone Stand",
+        "price": 40
+      },
+      {
+        "product": "Laptop",
+        "price": 1699
+      }
+    ]
+  },
+  {
+    "order_id": 46,
+    "customer_name": "David",
+    "order_date": "2025-10-11",
+    "items": [
+      {
+        "product": "Headphones",
+        "price": 109
+      },
+      {
+        "product": "Mouse",
+        "price": 27
+      }
+    ]
+  },
+  {
+    "order_id": 47,
+    "customer_name": "Grace",
+    "order_date": "2025-12-18",
+    "items": [
+      {
+        "product": "External SSD",
+        "price": 222
+      },
+      {
+        "product": "Monitor",
+        "price": 556
+      },
+      {
+        "product": "Webcam",
+        "price": 73
+      }
+    ]
+  },
+  {
+    "order_id": 48,
+    "customer_name": "Noah",
+    "order_date": "2025-05-22",
+    "items": [
+      {
+        "product": "Headphones",
+        "price": 52
+      },
+      {
+        "product": "Laptop",
+        "price": 803
+      },
+      {
+        "product": "Mouse",
+        "price": 31
+      },
+      {
+        "product": "Webcam",
+        "price": 138
+      }
+    ]
+  },
+  {
+    "order_id": 49,
+    "customer_name": "Olivia",
+    "order_date": "2025-10-10",
+    "items": [
+      {
+        "product": "Headphones",
+        "price": 248
+      },
+      {
+        "product": "Keyboard",
+        "price": 96
+      }
+    ]
+  },
+  {
+    "order_id": 50,
+    "customer_name": "Carla",
+    "order_date": "2025-12-20",
+    "items": [
+      {
+        "product": "Mouse",
+        "price": 19
+      }
+    ]
+  },
+  {
+    "order_id": 51,
+    "customer_name": "Elena",
+    "order_date": "2025-08-09",
+    "items": [
+      {
+        "product": "Webcam",
+        "price": 56
+      }
+    ]
+  },
+  {
+    "order_id": 52,
+    "customer_name": "Liam",
+    "order_date": "2025-01-21",
+    "items": [
+      {
+        "product": "Headphones",
+        "price": 213
+      }
+    ]
+  },
+  {
+    "order_id": 53,
+    "customer_name": "Liam",
+    "order_date": "2025-10-14",
+    "items": [
+      {
+        "product": "Monitor",
+        "price": 572
+      },
+      {
+        "product": "Mouse",
+        "price": 36
+      }
+    ]
+  },
+  {
+    "order_id": 54,
+    "customer_name": "Farid",
+    "order_date": "2025-07-31",
+    "items": [
+      {
+        "product": "Monitor",
+        "price": 132
+      },
+      {
+        "product": "Keyboard",
+        "price": 47
+      }
+    ]
+  },
+  {
+    "order_id": 55,
+    "customer_name": "Farid",
+    "order_date": "2025-12-26",
+    "items": [
+      {
+        "product": "USB Hub",
+        "price": 21
+      },
+      {
+        "product": "Monitor",
+        "price": 315
+      },
+      {
+        "product": "Headphones",
+        "price": 49
+      }
+    ]
+  },
+  {
+    "order_id": 56,
+    "customer_name": "Jamal",
+    "order_date": "2025-04-27",
+    "items": [
+      {
+        "product": "Monitor",
+        "price": 234
+      },
+      {
+        "product": "External SSD",
+        "price": 66
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 62
+      },
+      {
+        "product": "Keyboard",
+        "price": 49
+      }
+    ]
+  },
+  {
+    "order_id": 57,
+    "customer_name": "Isabel",
+    "order_date": "2025-06-29",
+    "items": [
+      {
+        "product": "Webcam",
+        "price": 122
+      },
+      {
+        "product": "Headphones",
+        "price": 290
+      },
+      {
+        "product": "Mouse",
+        "price": 35
+      },
+      {
+        "product": "USB Hub",
+        "price": 58
+      }
+    ]
+  },
+  {
+    "order_id": 58,
+    "customer_name": "Farid",
+    "order_date": "2025-10-25",
+    "items": [
+      {
+        "product": "Laptop",
+        "price": 1785
+      },
+      {
+        "product": "Mouse",
+        "price": 26
+      },
+      {
+        "product": "Headphones",
+        "price": 49
+      }
+    ]
+  },
+  {
+    "order_id": 59,
+    "customer_name": "Noah",
+    "order_date": "2025-06-26",
+    "items": [
+      {
+        "product": "External SSD",
+        "price": 246
+      }
+    ]
+  },
+  {
+    "order_id": 60,
+    "customer_name": "Maya",
+    "order_date": "2025-10-23",
+    "items": [
+      {
+        "product": "USB Hub",
+        "price": 27
+      },
+      {
+        "product": "Phone Stand",
+        "price": 18
+      },
+      {
+        "product": "Mouse",
+        "price": 12
+      }
+    ]
+  },
+  {
+    "order_id": 61,
+    "customer_name": "Noah",
+    "order_date": "2025-02-05",
+    "items": [
+      {
+        "product": "Laptop",
+        "price": 1771
+      },
+      {
+        "product": "Phone Stand",
+        "price": 31
+      },
+      {
+        "product": "Monitor",
+        "price": 591
+      },
+      {
+        "product": "Keyboard",
+        "price": 67
+      }
+    ]
+  },
+  {
+    "order_id": 62,
+    "customer_name": "Noah",
+    "order_date": "2025-06-17",
+    "items": [
+      {
+        "product": "Mouse",
+        "price": 35
+      },
+      {
+        "product": "Headphones",
+        "price": 181
+      },
+      {
+        "product": "Phone Stand",
+        "price": 27
+      }
+    ]
+  },
+  {
+    "order_id": 63,
+    "customer_name": "Maya",
+    "order_date": "2025-12-13",
+    "items": [
+      {
+        "product": "Monitor",
+        "price": 503
+      },
+      {
+        "product": "USB Hub",
+        "price": 26
+      }
+    ]
+  },
+  {
+    "order_id": 64,
+    "customer_name": "Jamal",
+    "order_date": "2025-05-27",
+    "items": [
+      {
+        "product": "USB Hub",
+        "price": 28
+      },
+      {
+        "product": "Phone Stand",
+        "price": 23
+      },
+      {
+        "product": "Laptop",
+        "price": 1604
+      }
+    ]
+  },
+  {
+    "order_id": 65,
+    "customer_name": "Grace",
+    "order_date": "2025-09-19",
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "price": 50
+      },
+      {
+        "product": "External SSD",
+        "price": 248
+      },
+      {
+        "product": "Phone Stand",
+        "price": 15
+      }
+    ]
+  },
+  {
+    "order_id": 66,
+    "customer_name": "Katya",
+    "order_date": "2025-02-17",
+    "items": [
+      {
+        "product": "Headphones",
+        "price": 150
+      }
+    ]
+  },
+  {
+    "order_id": 67,
+    "customer_name": "Alice",
+    "order_date": "2025-01-24",
+    "items": [
+      {
+        "product": "Monitor",
+        "price": 245
+      },
+      {
+        "product": "External SSD",
+        "price": 181
+      },
+      {
+        "product": "Keyboard",
+        "price": 103
+      }
+    ]
+  },
+  {
+    "order_id": 68,
+    "customer_name": "Noah",
+    "order_date": "2025-11-19",
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "price": 56
+      }
+    ]
+  },
+  {
+    "order_id": 69,
+    "customer_name": "Maya",
+    "order_date": "2025-05-05",
+    "items": [
+      {
+        "product": "USB Hub",
+        "price": 24
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 61
+      }
+    ]
+  },
+  {
+    "order_id": 70,
+    "customer_name": "Noah",
+    "order_date": "2025-04-23",
+    "items": [
+      {
+        "product": "Mouse",
+        "price": 21
+      }
+    ]
+  },
+  {
+    "order_id": 71,
+    "customer_name": "David",
+    "order_date": "2025-08-22",
+    "items": [
+      {
+        "product": "Laptop",
+        "price": 936
+      },
+      {
+        "product": "Phone Stand",
+        "price": 35
+      },
+      {
+        "product": "Monitor",
+        "price": 357
+      },
+      {
+        "product": "USB Hub",
+        "price": 57
+      }
+    ]
+  },
+  {
+    "order_id": 72,
+    "customer_name": "Olivia",
+    "order_date": "2025-03-23",
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "price": 67
+      },
+      {
+        "product": "Phone Stand",
+        "price": 37
+      },
+      {
+        "product": "USB Hub",
+        "price": 45
+      }
+    ]
+  },
+  {
+    "order_id": 73,
+    "customer_name": "Priya",
+    "order_date": "2025-11-17",
+    "items": [
+      {
+        "product": "Headphones",
+        "price": 152
+      },
+      {
+        "product": "Monitor",
+        "price": 260
+      },
+      {
+        "product": "External SSD",
+        "price": 172
+      },
+      {
+        "product": "USB Hub",
+        "price": 19
+      }
+    ]
+  },
+  {
+    "order_id": 74,
+    "customer_name": "Katya",
+    "order_date": "2025-10-04",
+    "items": [
+      {
+        "product": "Monitor",
+        "price": 161
+      },
+      {
+        "product": "Headphones",
+        "price": 100
+      },
+      {
+        "product": "Webcam",
+        "price": 59
+      }
+    ]
+  },
+  {
+    "order_id": 75,
+    "customer_name": "Grace",
+    "order_date": "2025-02-02",
+    "items": [
+      {
+        "product": "USB Hub",
+        "price": 41
+      },
+      {
+        "product": "Keyboard",
+        "price": 77
+      }
+    ]
+  },
+  {
+    "order_id": 76,
+    "customer_name": "Bob",
+    "order_date": "2025-04-16",
+    "items": [
+      {
+        "product": "Phone Stand",
+        "price": 36
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 46
+      },
+      {
+        "product": "USB Hub",
+        "price": 39
+      }
+    ]
+  },
+  {
+    "order_id": 77,
+    "customer_name": "Maya",
+    "order_date": "2025-09-02",
+    "items": [
+      {
+        "product": "External SSD",
+        "price": 61
+      }
+    ]
+  },
+  {
+    "order_id": 78,
+    "customer_name": "Hiro",
+    "order_date": "2025-09-07",
+    "items": [
+      {
+        "product": "Headphones",
+        "price": 142
+      },
+      {
+        "product": "USB Hub",
+        "price": 32
+      },
+      {
+        "product": "Phone Stand",
+        "price": 23
+      }
+    ]
+  },
+  {
+    "order_id": 79,
+    "customer_name": "Maya",
+    "order_date": "2025-03-26",
+    "items": [
+      {
+        "product": "Laptop",
+        "price": 1660
+      },
+      {
+        "product": "USB Hub",
+        "price": 44
+      },
+      {
+        "product": "Webcam",
+        "price": 56
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 59
+      }
+    ]
+  },
+  {
+    "order_id": 80,
+    "customer_name": "Alice",
+    "order_date": "2025-02-12",
+    "items": [
+      {
+        "product": "USB Hub",
+        "price": 56
+      }
+    ]
+  },
+  {
+    "order_id": 81,
+    "customer_name": "Isabel",
+    "order_date": "2025-07-14",
+    "items": [
+      {
+        "product": "Keyboard",
+        "price": 66
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 33
+      },
+      {
+        "product": "External SSD",
+        "price": 176
+      },
+      {
+        "product": "Laptop",
+        "price": 1134
+      }
+    ]
+  },
+  {
+    "order_id": 82,
+    "customer_name": "Isabel",
+    "order_date": "2025-02-11",
+    "items": [
+      {
+        "product": "USB Hub",
+        "price": 45
+      },
+      {
+        "product": "Headphones",
+        "price": 39
+      },
+      {
+        "product": "External SSD",
+        "price": 198
+      }
+    ]
+  },
+  {
+    "order_id": 83,
+    "customer_name": "Hiro",
+    "order_date": "2025-11-29",
+    "items": [
+      {
+        "product": "Webcam",
+        "price": 48
+      }
+    ]
+  },
+  {
+    "order_id": 84,
+    "customer_name": "Hiro",
+    "order_date": "2025-04-13",
+    "items": [
+      {
+        "product": "Laptop",
+        "price": 1659
+      }
+    ]
+  },
+  {
+    "order_id": 85,
+    "customer_name": "Elena",
+    "order_date": "2025-05-03",
+    "items": [
+      {
+        "product": "External SSD",
+        "price": 92
+      }
+    ]
+  },
+  {
+    "order_id": 86,
+    "customer_name": "Isabel",
+    "order_date": "2025-07-08",
+    "items": [
+      {
+        "product": "Mouse",
+        "price": 20
+      },
+      {
+        "product": "Monitor",
+        "price": 430
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 58
+      },
+      {
+        "product": "Webcam",
+        "price": 135
+      }
+    ]
+  },
+  {
+    "order_id": 87,
+    "customer_name": "Jamal",
+    "order_date": "2025-02-25",
+    "items": [
+      {
+        "product": "Keyboard",
+        "price": 99
+      }
+    ]
+  },
+  {
+    "order_id": 88,
+    "customer_name": "Maya",
+    "order_date": "2025-07-23",
+    "items": [
+      {
+        "product": "Headphones",
+        "price": 131
+      }
+    ]
+  },
+  {
+    "order_id": 89,
+    "customer_name": "Hiro",
+    "order_date": "2025-02-22",
+    "items": [
+      {
+        "product": "External SSD",
+        "price": 238
+      }
+    ]
+  },
+  {
+    "order_id": 90,
+    "customer_name": "Liam",
+    "order_date": "2025-09-30",
+    "items": [
+      {
+        "product": "External SSD",
+        "price": 169
+      },
+      {
+        "product": "Mouse",
+        "price": 52
+      },
+      {
+        "product": "Laptop",
+        "price": 1179
+      }
+    ]
+  },
+  {
+    "order_id": 91,
+    "customer_name": "Katya",
+    "order_date": "2025-01-07",
+    "items": [
+      {
+        "product": "Phone Stand",
+        "price": 37
+      }
+    ]
+  },
+  {
+    "order_id": 92,
+    "customer_name": "Olivia",
+    "order_date": "2025-12-29",
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "price": 29
+      },
+      {
+        "product": "Mouse",
+        "price": 37
+      },
+      {
+        "product": "USB Hub",
+        "price": 26
+      },
+      {
+        "product": "Keyboard",
+        "price": 118
+      }
+    ]
+  },
+  {
+    "order_id": 93,
+    "customer_name": "Olivia",
+    "order_date": "2025-08-12",
+    "items": [
+      {
+        "product": "External SSD",
+        "price": 247
+      },
+      {
+        "product": "Phone Stand",
+        "price": 28
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 37
+      }
+    ]
+  },
+  {
+    "order_id": 94,
+    "customer_name": "Olivia",
+    "order_date": "2025-05-05",
+    "items": [
+      {
+        "product": "Monitor",
+        "price": 504
+      },
+      {
+        "product": "Mouse",
+        "price": 39
+      },
+      {
+        "product": "Headphones",
+        "price": 224
+      }
+    ]
+  },
+  {
+    "order_id": 95,
+    "customer_name": "Farid",
+    "order_date": "2025-09-07",
+    "items": [
+      {
+        "product": "Laptop",
+        "price": 1017
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 42
+      },
+      {
+        "product": "Webcam",
+        "price": 142
+      }
+    ]
+  },
+  {
+    "order_id": 96,
+    "customer_name": "Alice",
+    "order_date": "2025-09-22",
+    "items": [
+      {
+        "product": "Webcam",
+        "price": 64
+      },
+      {
+        "product": "Headphones",
+        "price": 73
+      },
+      {
+        "product": "Phone Stand",
+        "price": 17
+      }
+    ]
+  },
+  {
+    "order_id": 97,
+    "customer_name": "Priya",
+    "order_date": "2025-11-27",
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "price": 65
+      },
+      {
+        "product": "Phone Stand",
+        "price": 25
+      },
+      {
+        "product": "Monitor",
+        "price": 349
+      },
+      {
+        "product": "Webcam",
+        "price": 141
+      }
+    ]
+  },
+  {
+    "order_id": 98,
+    "customer_name": "Jamal",
+    "order_date": "2025-04-24",
+    "items": [
+      {
+        "product": "Mouse",
+        "price": 35
+      }
+    ]
+  },
+  {
+    "order_id": 99,
+    "customer_name": "Priya",
+    "order_date": "2025-10-11",
+    "items": [
+      {
+        "product": "Headphones",
+        "price": 206
+      },
+      {
+        "product": "Webcam",
+        "price": 94
+      }
+    ]
+  },
+  {
+    "order_id": 100,
+    "customer_name": "Jamal",
+    "order_date": "2025-05-09",
+    "items": [
+      {
+        "product": "Webcam",
+        "price": 69
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 27
+      },
+      {
+        "product": "Headphones",
+        "price": 128
+      }
+    ]
+  },
+  {
+    "order_id": 101,
+    "customer_name": "Grace",
+    "order_date": "2025-04-21",
+    "items": [
+      {
+        "product": "Mouse",
+        "price": 57
+      },
+      {
+        "product": "Phone Stand",
+        "price": 25
+      },
+      {
+        "product": "Keyboard",
+        "price": 60
+      }
+    ]
+  },
+  {
+    "order_id": 102,
+    "customer_name": "Hiro",
+    "order_date": "2025-07-04",
+    "items": [
+      {
+        "product": "Mouse",
+        "price": 21
+      },
+      {
+        "product": "Monitor",
+        "price": 274
+      },
+      {
+        "product": "Headphones",
+        "price": 37
+      }
+    ]
+  },
+  {
+    "order_id": 103,
+    "customer_name": "Bob",
+    "order_date": "2025-10-11",
+    "items": [
+      {
+        "product": "Headphones",
+        "price": 179
+      },
+      {
+        "product": "Laptop",
+        "price": 1514
+      }
+    ]
+  },
+  {
+    "order_id": 104,
+    "customer_name": "Alice",
+    "order_date": "2025-10-21",
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "price": 38
+      },
+      {
+        "product": "Mouse",
+        "price": 40
+      }
+    ]
+  },
+  {
+    "order_id": 105,
+    "customer_name": "Isabel",
+    "order_date": "2025-09-02",
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "price": 27
+      },
+      {
+        "product": "Webcam",
+        "price": 145
+      },
+      {
+        "product": "Keyboard",
+        "price": 33
+      },
+      {
+        "product": "Laptop",
+        "price": 1210
+      }
+    ]
+  },
+  {
+    "order_id": 106,
+    "customer_name": "Jamal",
+    "order_date": "2025-02-13",
+    "items": [
+      {
+        "product": "Mouse",
+        "price": 25
+      },
+      {
+        "product": "Laptop",
+        "price": 921
+      },
+      {
+        "product": "Keyboard",
+        "price": 96
+      },
+      {
+        "product": "External SSD",
+        "price": 166
+      }
+    ]
+  },
+  {
+    "order_id": 107,
+    "customer_name": "Olivia",
+    "order_date": "2025-08-15",
+    "items": [
+      {
+        "product": "Phone Stand",
+        "price": 19
+      },
+      {
+        "product": "USB Hub",
+        "price": 52
+      }
+    ]
+  },
+  {
+    "order_id": 108,
+    "customer_name": "Grace",
+    "order_date": "2025-11-17",
+    "items": [
+      {
+        "product": "Headphones",
+        "price": 138
+      },
+      {
+        "product": "Laptop",
+        "price": 1070
+      },
+      {
+        "product": "Mouse",
+        "price": 52
+      },
+      {
+        "product": "USB Hub",
+        "price": 20
+      }
+    ]
+  },
+  {
+    "order_id": 109,
+    "customer_name": "Carla",
+    "order_date": "2025-03-22",
+    "items": [
+      {
+        "product": "Monitor",
+        "price": 121
+      },
+      {
+        "product": "Keyboard",
+        "price": 77
+      }
+    ]
+  },
+  {
+    "order_id": 110,
+    "customer_name": "Hiro",
+    "order_date": "2025-05-28",
+    "items": [
+      {
+        "product": "External SSD",
+        "price": 240
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 38
+      },
+      {
+        "product": "Headphones",
+        "price": 262
+      },
+      {
+        "product": "Laptop",
+        "price": 872
+      }
+    ]
+  },
+  {
+    "order_id": 111,
+    "customer_name": "Noah",
+    "order_date": "2025-02-28",
+    "items": [
+      {
+        "product": "Headphones",
+        "price": 145
+      },
+      {
+        "product": "Monitor",
+        "price": 451
+      }
+    ]
+  },
+  {
+    "order_id": 112,
+    "customer_name": "Carla",
+    "order_date": "2025-01-31",
+    "items": [
+      {
+        "product": "Headphones",
+        "price": 114
+      },
+      {
+        "product": "Keyboard",
+        "price": 126
+      }
+    ]
+  },
+  {
+    "order_id": 113,
+    "customer_name": "David",
+    "order_date": "2025-08-28",
+    "items": [
+      {
+        "product": "External SSD",
+        "price": 236
+      },
+      {
+        "product": "Headphones",
+        "price": 185
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 64
+      }
+    ]
+  },
+  {
+    "order_id": 114,
+    "customer_name": "Carla",
+    "order_date": "2025-11-03",
+    "items": [
+      {
+        "product": "Headphones",
+        "price": 50
+      },
+      {
+        "product": "Phone Stand",
+        "price": 38
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 47
+      },
+      {
+        "product": "Monitor",
+        "price": 496
+      }
+    ]
+  },
+  {
+    "order_id": 115,
+    "customer_name": "Carla",
+    "order_date": "2025-04-28",
+    "items": [
+      {
+        "product": "External SSD",
+        "price": 232
+      },
+      {
+        "product": "Headphones",
+        "price": 40
+      },
+      {
+        "product": "Laptop",
+        "price": 1583
+      }
+    ]
+  },
+  {
+    "order_id": 116,
+    "customer_name": "Priya",
+    "order_date": "2025-09-23",
+    "items": [
+      {
+        "product": "External SSD",
+        "price": 226
+      },
+      {
+        "product": "Laptop",
+        "price": 1252
+      },
+      {
+        "product": "Keyboard",
+        "price": 142
+      }
+    ]
+  },
+  {
+    "order_id": 117,
+    "customer_name": "Carla",
+    "order_date": "2025-08-29",
+    "items": [
+      {
+        "product": "Keyboard",
+        "price": 69
+      },
+      {
+        "product": "USB Hub",
+        "price": 41
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 41
+      }
+    ]
+  },
+  {
+    "order_id": 118,
+    "customer_name": "Noah",
+    "order_date": "2025-12-22",
+    "items": [
+      {
+        "product": "Mouse",
+        "price": 41
+      },
+      {
+        "product": "Keyboard",
+        "price": 61
+      },
+      {
+        "product": "Webcam",
+        "price": 124
+      }
+    ]
+  },
+  {
+    "order_id": 119,
+    "customer_name": "Katya",
+    "order_date": "2025-05-10",
+    "items": [
+      {
+        "product": "Phone Stand",
+        "price": 20
+      },
+      {
+        "product": "Laptop",
+        "price": 918
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 69
+      },
+      {
+        "product": "External SSD",
+        "price": 163
+      }
+    ]
+  },
+  {
+    "order_id": 120,
+    "customer_name": "Olivia",
+    "order_date": "2025-07-31",
+    "items": [
+      {
+        "product": "Phone Stand",
+        "price": 11
+      }
+    ]
+  },
+  {
+    "order_id": 121,
+    "customer_name": "Priya",
+    "order_date": "2025-11-17",
+    "items": [
+      {
+        "product": "Phone Stand",
+        "price": 24
+      },
+      {
+        "product": "Webcam",
+        "price": 137
+      }
+    ]
+  },
+  {
+    "order_id": 122,
+    "customer_name": "Isabel",
+    "order_date": "2025-10-09",
+    "items": [
+      {
+        "product": "Monitor",
+        "price": 187
+      }
+    ]
+  },
+  {
+    "order_id": 123,
+    "customer_name": "Alice",
+    "order_date": "2025-11-19",
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "price": 58
+      },
+      {
+        "product": "External SSD",
+        "price": 121
+      },
+      {
+        "product": "Mouse",
+        "price": 55
+      }
+    ]
+  },
+  {
+    "order_id": 124,
+    "customer_name": "Alice",
+    "order_date": "2025-10-10",
+    "items": [
+      {
+        "product": "Headphones",
+        "price": 238
+      },
+      {
+        "product": "Phone Stand",
+        "price": 12
+      }
+    ]
+  },
+  {
+    "order_id": 125,
+    "customer_name": "David",
+    "order_date": "2025-11-28",
+    "items": [
+      {
+        "product": "Mouse",
+        "price": 19
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 51
+      }
+    ]
+  },
+  {
+    "order_id": 126,
+    "customer_name": "Priya",
+    "order_date": "2025-08-30",
+    "items": [
+      {
+        "product": "Phone Stand",
+        "price": 17
+      },
+      {
+        "product": "Headphones",
+        "price": 263
+      },
+      {
+        "product": "USB Hub",
+        "price": 50
+      }
+    ]
+  },
+  {
+    "order_id": 127,
+    "customer_name": "Elena",
+    "order_date": "2025-02-05",
+    "items": [
+      {
+        "product": "USB Hub",
+        "price": 32
+      },
+      {
+        "product": "Monitor",
+        "price": 515
+      }
+    ]
+  },
+  {
+    "order_id": 128,
+    "customer_name": "Alice",
+    "order_date": "2025-05-25",
+    "items": [
+      {
+        "product": "Webcam",
+        "price": 132
+      },
+      {
+        "product": "Phone Stand",
+        "price": 19
+      },
+      {
+        "product": "Headphones",
+        "price": 280
+      },
+      {
+        "product": "USB Hub",
+        "price": 24
+      }
+    ]
+  },
+  {
+    "order_id": 129,
+    "customer_name": "Maya",
+    "order_date": "2025-08-22",
+    "items": [
+      {
+        "product": "Phone Stand",
+        "price": 39
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 40
+      },
+      {
+        "product": "Webcam",
+        "price": 64
+      },
+      {
+        "product": "Keyboard",
+        "price": 150
+      }
+    ]
+  },
+  {
+    "order_id": 130,
+    "customer_name": "Hiro",
+    "order_date": "2025-07-30",
+    "items": [
+      {
+        "product": "External SSD",
+        "price": 71
+      },
+      {
+        "product": "USB Hub",
+        "price": 35
+      }
+    ]
+  },
+  {
+    "order_id": 131,
+    "customer_name": "Bob",
+    "order_date": "2025-03-06",
+    "items": [
+      {
+        "product": "USB Hub",
+        "price": 47
+      },
+      {
+        "product": "External SSD",
+        "price": 211
+      },
+      {
+        "product": "Keyboard",
+        "price": 67
+      },
+      {
+        "product": "Monitor",
+        "price": 565
+      }
+    ]
+  },
+  {
+    "order_id": 132,
+    "customer_name": "David",
+    "order_date": "2025-09-27",
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "price": 78
+      }
+    ]
+  },
+  {
+    "order_id": 133,
+    "customer_name": "Elena",
+    "order_date": "2025-02-08",
+    "items": [
+      {
+        "product": "Laptop",
+        "price": 1280
+      },
+      {
+        "product": "Keyboard",
+        "price": 125
+      },
+      {
+        "product": "USB Hub",
+        "price": 31
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 41
+      }
+    ]
+  },
+  {
+    "order_id": 134,
+    "customer_name": "Priya",
+    "order_date": "2025-10-05",
+    "items": [
+      {
+        "product": "Mouse",
+        "price": 12
+      },
+      {
+        "product": "Webcam",
+        "price": 119
+      },
+      {
+        "product": "USB Hub",
+        "price": 19
+      },
+      {
+        "product": "Keyboard",
+        "price": 55
+      }
+    ]
+  },
+  {
+    "order_id": 135,
+    "customer_name": "David",
+    "order_date": "2025-11-21",
+    "items": [
+      {
+        "product": "Monitor",
+        "price": 480
+      },
+      {
+        "product": "Mouse",
+        "price": 16
+      },
+      {
+        "product": "USB Hub",
+        "price": 43
+      }
+    ]
+  },
+  {
+    "order_id": 136,
+    "customer_name": "Bob",
+    "order_date": "2025-06-16",
+    "items": [
+      {
+        "product": "Headphones",
+        "price": 58
+      },
+      {
+        "product": "Laptop",
+        "price": 1100
+      }
+    ]
+  },
+  {
+    "order_id": 137,
+    "customer_name": "Hiro",
+    "order_date": "2025-09-29",
+    "items": [
+      {
+        "product": "Webcam",
+        "price": 92
+      },
+      {
+        "product": "USB Hub",
+        "price": 51
+      },
+      {
+        "product": "Keyboard",
+        "price": 112
+      }
+    ]
+  },
+  {
+    "order_id": 138,
+    "customer_name": "Carla",
+    "order_date": "2025-11-09",
+    "items": [
+      {
+        "product": "Keyboard",
+        "price": 136
+      },
+      {
+        "product": "External SSD",
+        "price": 157
+      }
+    ]
+  },
+  {
+    "order_id": 139,
+    "customer_name": "Hiro",
+    "order_date": "2025-08-25",
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "price": 60
+      },
+      {
+        "product": "Keyboard",
+        "price": 57
+      }
+    ]
+  },
+  {
+    "order_id": 140,
+    "customer_name": "Farid",
+    "order_date": "2025-02-07",
+    "items": [
+      {
+        "product": "Headphones",
+        "price": 256
+      },
+      {
+        "product": "Laptop",
+        "price": 1767
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 42
+      },
+      {
+        "product": "Keyboard",
+        "price": 100
+      }
+    ]
+  },
+  {
+    "order_id": 141,
+    "customer_name": "Jamal",
+    "order_date": "2025-04-12",
+    "items": [
+      {
+        "product": "USB Hub",
+        "price": 39
+      },
+      {
+        "product": "Headphones",
+        "price": 277
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 26
+      }
+    ]
+  },
+  {
+    "order_id": 142,
+    "customer_name": "Jamal",
+    "order_date": "2025-12-25",
+    "items": [
+      {
+        "product": "USB Hub",
+        "price": 33
+      },
+      {
+        "product": "Webcam",
+        "price": 42
+      }
+    ]
+  },
+  {
+    "order_id": 143,
+    "customer_name": "Priya",
+    "order_date": "2025-05-27",
+    "items": [
+      {
+        "product": "Headphones",
+        "price": 147
+      },
+      {
+        "product": "Laptop",
+        "price": 1421
+      },
+      {
+        "product": "Phone Stand",
+        "price": 35
+      },
+      {
+        "product": "External SSD",
+        "price": 150
+      }
+    ]
+  },
+  {
+    "order_id": 144,
+    "customer_name": "Elena",
+    "order_date": "2025-11-18",
+    "items": [
+      {
+        "product": "Monitor",
+        "price": 169
+      },
+      {
+        "product": "Headphones",
+        "price": 50
+      }
+    ]
+  },
+  {
+    "order_id": 145,
+    "customer_name": "Elena",
+    "order_date": "2025-02-16",
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "price": 78
+      },
+      {
+        "product": "Laptop",
+        "price": 1102
+      },
+      {
+        "product": "Webcam",
+        "price": 81
+      }
+    ]
+  },
+  {
+    "order_id": 146,
+    "customer_name": "Liam",
+    "order_date": "2025-09-29",
+    "items": [
+      {
+        "product": "Keyboard",
+        "price": 89
+      },
+      {
+        "product": "Monitor",
+        "price": 587
+      },
+      {
+        "product": "External SSD",
+        "price": 129
+      },
+      {
+        "product": "USB Hub",
+        "price": 25
+      }
+    ]
+  },
+  {
+    "order_id": 147,
+    "customer_name": "David",
+    "order_date": "2025-08-28",
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "price": 24
+      },
+      {
+        "product": "Headphones",
+        "price": 102
+      },
+      {
+        "product": "Webcam",
+        "price": 136
+      }
+    ]
+  },
+  {
+    "order_id": 148,
+    "customer_name": "Liam",
+    "order_date": "2025-02-16",
+    "items": [
+      {
+        "product": "USB Hub",
+        "price": 40
+      },
+      {
+        "product": "Phone Stand",
+        "price": 10
+      }
+    ]
+  },
+  {
+    "order_id": 149,
+    "customer_name": "Liam",
+    "order_date": "2025-12-11",
+    "items": [
+      {
+        "product": "Phone Stand",
+        "price": 33
+      },
+      {
+        "product": "Mouse",
+        "price": 53
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 36
+      }
+    ]
+  },
+  {
+    "order_id": 150,
+    "customer_name": "Alice",
+    "order_date": "2025-11-14",
+    "items": [
+      {
+        "product": "Webcam",
+        "price": 111
+      },
+      {
+        "product": "Mouse",
+        "price": 30
+      },
+      {
+        "product": "Monitor",
+        "price": 588
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 59
+      }
+    ]
+  },
+  {
+    "order_id": 151,
+    "customer_name": "Jamal",
+    "order_date": "2025-11-29",
+    "items": [
+      {
+        "product": "Mouse",
+        "price": 36
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 27
+      }
+    ]
+  },
+  {
+    "order_id": 152,
+    "customer_name": "Jamal",
+    "order_date": "2025-09-10",
+    "items": [
+      {
+        "product": "Laptop",
+        "price": 918
+      },
+      {
+        "product": "External SSD",
+        "price": 84
+      }
+    ]
+  },
+  {
+    "order_id": 153,
+    "customer_name": "Maya",
+    "order_date": "2025-08-21",
+    "items": [
+      {
+        "product": "Phone Stand",
+        "price": 21
+      },
+      {
+        "product": "Keyboard",
+        "price": 110
+      }
+    ]
+  },
+  {
+    "order_id": 154,
+    "customer_name": "David",
+    "order_date": "2025-09-08",
+    "items": [
+      {
+        "product": "External SSD",
+        "price": 217
+      },
+      {
+        "product": "Keyboard",
+        "price": 77
+      },
+      {
+        "product": "USB Hub",
+        "price": 32
+      },
+      {
+        "product": "Webcam",
+        "price": 44
+      }
+    ]
+  },
+  {
+    "order_id": 155,
+    "customer_name": "Hiro",
+    "order_date": "2025-07-05",
+    "items": [
+      {
+        "product": "Monitor",
+        "price": 170
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 63
+      },
+      {
+        "product": "Phone Stand",
+        "price": 21
+      }
+    ]
+  },
+  {
+    "order_id": 156,
+    "customer_name": "Grace",
+    "order_date": "2025-03-04",
+    "items": [
+      {
+        "product": "Laptop",
+        "price": 1771
+      },
+      {
+        "product": "USB Hub",
+        "price": 44
+      },
+      {
+        "product": "Headphones",
+        "price": 76
+      }
+    ]
+  },
+  {
+    "order_id": 157,
+    "customer_name": "Bob",
+    "order_date": "2025-06-20",
+    "items": [
+      {
+        "product": "External SSD",
+        "price": 122
+      },
+      {
+        "product": "Laptop",
+        "price": 928
+      }
+    ]
+  },
+  {
+    "order_id": 158,
+    "customer_name": "Grace",
+    "order_date": "2025-10-28",
+    "items": [
+      {
+        "product": "Mouse",
+        "price": 23
+      },
+      {
+        "product": "Phone Stand",
+        "price": 36
+      }
+    ]
+  },
+  {
+    "order_id": 159,
+    "customer_name": "Alice",
+    "order_date": "2025-05-22",
+    "items": [
+      {
+        "product": "Webcam",
+        "price": 149
+      },
+      {
+        "product": "Keyboard",
+        "price": 150
+      }
+    ]
+  },
+  {
+    "order_id": 160,
+    "customer_name": "Isabel",
+    "order_date": "2025-03-31",
+    "items": [
+      {
+        "product": "Keyboard",
+        "price": 39
+      },
+      {
+        "product": "Phone Stand",
+        "price": 31
+      }
+    ]
+  },
+  {
+    "order_id": 161,
+    "customer_name": "Alice",
+    "order_date": "2025-07-03",
+    "items": [
+      {
+        "product": "Keyboard",
+        "price": 126
+      }
+    ]
+  },
+  {
+    "order_id": 162,
+    "customer_name": "Alice",
+    "order_date": "2025-03-31",
+    "items": [
+      {
+        "product": "External SSD",
+        "price": 127
+      },
+      {
+        "product": "Webcam",
+        "price": 46
+      }
+    ]
+  },
+  {
+    "order_id": 163,
+    "customer_name": "David",
+    "order_date": "2025-02-02",
+    "items": [
+      {
+        "product": "USB Hub",
+        "price": 45
+      },
+      {
+        "product": "Phone Stand",
+        "price": 24
+      }
+    ]
+  },
+  {
+    "order_id": 164,
+    "customer_name": "Hiro",
+    "order_date": "2025-11-11",
+    "items": [
+      {
+        "product": "Phone Stand",
+        "price": 11
+      },
+      {
+        "product": "Mouse",
+        "price": 56
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 70
+      }
+    ]
+  },
+  {
+    "order_id": 165,
+    "customer_name": "Priya",
+    "order_date": "2025-07-25",
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "price": 47
+      },
+      {
+        "product": "Laptop",
+        "price": 1502
+      },
+      {
+        "product": "Phone Stand",
+        "price": 13
+      }
+    ]
+  },
+  {
+    "order_id": 166,
+    "customer_name": "Elena",
+    "order_date": "2025-02-03",
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "price": 28
+      },
+      {
+        "product": "Mouse",
+        "price": 27
+      },
+      {
+        "product": "Phone Stand",
+        "price": 29
+      },
+      {
+        "product": "Keyboard",
+        "price": 106
+      }
+    ]
+  },
+  {
+    "order_id": 167,
+    "customer_name": "Olivia",
+    "order_date": "2025-09-16",
+    "items": [
+      {
+        "product": "USB Hub",
+        "price": 53
+      },
+      {
+        "product": "Phone Stand",
+        "price": 23
+      },
+      {
+        "product": "Headphones",
+        "price": 80
+      }
+    ]
+  },
+  {
+    "order_id": 168,
+    "customer_name": "Grace",
+    "order_date": "2025-08-09",
+    "items": [
+      {
+        "product": "Phone Stand",
+        "price": 24
+      }
+    ]
+  },
+  {
+    "order_id": 169,
+    "customer_name": "Olivia",
+    "order_date": "2025-07-24",
+    "items": [
+      {
+        "product": "USB Hub",
+        "price": 41
+      },
+      {
+        "product": "Webcam",
+        "price": 133
+      }
+    ]
+  },
+  {
+    "order_id": 170,
+    "customer_name": "Noah",
+    "order_date": "2025-06-10",
+    "items": [
+      {
+        "product": "Webcam",
+        "price": 125
+      }
+    ]
+  },
+  {
+    "order_id": 171,
+    "customer_name": "Carla",
+    "order_date": "2025-02-16",
+    "items": [
+      {
+        "product": "Webcam",
+        "price": 146
+      },
+      {
+        "product": "Keyboard",
+        "price": 35
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 25
+      }
+    ]
+  },
+  {
+    "order_id": 172,
+    "customer_name": "Bob",
+    "order_date": "2025-10-28",
+    "items": [
+      {
+        "product": "Mouse",
+        "price": 45
+      },
+      {
+        "product": "Webcam",
+        "price": 111
+      },
+      {
+        "product": "Keyboard",
+        "price": 67
+      },
+      {
+        "product": "Headphones",
+        "price": 92
+      }
+    ]
+  },
+  {
+    "order_id": 173,
+    "customer_name": "Jamal",
+    "order_date": "2025-06-30",
+    "items": [
+      {
+        "product": "Webcam",
+        "price": 53
+      },
+      {
+        "product": "USB Hub",
+        "price": 51
+      },
+      {
+        "product": "Laptop",
+        "price": 1319
+      },
+      {
+        "product": "Keyboard",
+        "price": 52
+      }
+    ]
+  },
+  {
+    "order_id": 174,
+    "customer_name": "David",
+    "order_date": "2025-06-29",
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "price": 74
+      },
+      {
+        "product": "Monitor",
+        "price": 404
+      }
+    ]
+  },
+  {
+    "order_id": 175,
+    "customer_name": "Noah",
+    "order_date": "2025-10-15",
+    "items": [
+      {
+        "product": "Mouse",
+        "price": 59
+      },
+      {
+        "product": "Headphones",
+        "price": 43
+      },
+      {
+        "product": "Monitor",
+        "price": 431
+      }
+    ]
+  },
+  {
+    "order_id": 176,
+    "customer_name": "Jamal",
+    "order_date": "2025-06-23",
+    "items": [
+      {
+        "product": "Laptop",
+        "price": 1159
+      },
+      {
+        "product": "Keyboard",
+        "price": 25
+      },
+      {
+        "product": "Headphones",
+        "price": 122
+      }
+    ]
+  },
+  {
+    "order_id": 177,
+    "customer_name": "Carla",
+    "order_date": "2025-03-14",
+    "items": [
+      {
+        "product": "External SSD",
+        "price": 249
+      },
+      {
+        "product": "USB Hub",
+        "price": 55
+      }
+    ]
+  },
+  {
+    "order_id": 178,
+    "customer_name": "Grace",
+    "order_date": "2025-07-12",
+    "items": [
+      {
+        "product": "Mouse",
+        "price": 36
+      }
+    ]
+  },
+  {
+    "order_id": 179,
+    "customer_name": "Katya",
+    "order_date": "2025-10-18",
+    "items": [
+      {
+        "product": "Webcam",
+        "price": 116
+      },
+      {
+        "product": "Keyboard",
+        "price": 35
+      },
+      {
+        "product": "External SSD",
+        "price": 73
+      },
+      {
+        "product": "Phone Stand",
+        "price": 14
+      }
+    ]
+  },
+  {
+    "order_id": 180,
+    "customer_name": "Carla",
+    "order_date": "2025-05-20",
+    "items": [
+      {
+        "product": "External SSD",
+        "price": 173
+      },
+      {
+        "product": "Laptop",
+        "price": 1477
+      }
+    ]
+  },
+  {
+    "order_id": 181,
+    "customer_name": "Grace",
+    "order_date": "2025-09-20",
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "price": 27
+      },
+      {
+        "product": "External SSD",
+        "price": 148
+      },
+      {
+        "product": "USB Hub",
+        "price": 42
+      },
+      {
+        "product": "Keyboard",
+        "price": 39
+      }
+    ]
+  },
+  {
+    "order_id": 182,
+    "customer_name": "Bob",
+    "order_date": "2025-04-23",
+    "items": [
+      {
+        "product": "External SSD",
+        "price": 161
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 58
+      },
+      {
+        "product": "Headphones",
+        "price": 58
+      }
+    ]
+  },
+  {
+    "order_id": 183,
+    "customer_name": "Jamal",
+    "order_date": "2025-04-19",
+    "items": [
+      {
+        "product": "Monitor",
+        "price": 512
+      }
+    ]
+  },
+  {
+    "order_id": 184,
+    "customer_name": "Katya",
+    "order_date": "2025-03-03",
+    "items": [
+      {
+        "product": "Headphones",
+        "price": 33
+      },
+      {
+        "product": "External SSD",
+        "price": 187
+      }
+    ]
+  },
+  {
+    "order_id": 185,
+    "customer_name": "Hiro",
+    "order_date": "2025-09-14",
+    "items": [
+      {
+        "product": "Keyboard",
+        "price": 96
+      },
+      {
+        "product": "External SSD",
+        "price": 231
+      },
+      {
+        "product": "USB Hub",
+        "price": 37
+      },
+      {
+        "product": "Headphones",
+        "price": 66
+      }
+    ]
+  },
+  {
+    "order_id": 186,
+    "customer_name": "Carla",
+    "order_date": "2025-06-10",
+    "items": [
+      {
+        "product": "Laptop",
+        "price": 1389
+      },
+      {
+        "product": "USB Hub",
+        "price": 42
+      },
+      {
+        "product": "External SSD",
+        "price": 206
+      },
+      {
+        "product": "Monitor",
+        "price": 327
+      }
+    ]
+  },
+  {
+    "order_id": 187,
+    "customer_name": "Katya",
+    "order_date": "2025-03-29",
+    "items": [
+      {
+        "product": "Headphones",
+        "price": 265
+      },
+      {
+        "product": "Mouse",
+        "price": 54
+      },
+      {
+        "product": "USB Hub",
+        "price": 38
+      },
+      {
+        "product": "Laptop",
+        "price": 890
+      }
+    ]
+  },
+  {
+    "order_id": 188,
+    "customer_name": "Maya",
+    "order_date": "2025-09-26",
+    "items": [
+      {
+        "product": "Mouse",
+        "price": 15
+      },
+      {
+        "product": "Monitor",
+        "price": 322
+      },
+      {
+        "product": "USB Hub",
+        "price": 34
+      },
+      {
+        "product": "Headphones",
+        "price": 203
+      }
+    ]
+  },
+  {
+    "order_id": 189,
+    "customer_name": "Carla",
+    "order_date": "2025-09-19",
+    "items": [
+      {
+        "product": "Webcam",
+        "price": 121
+      },
+      {
+        "product": "Keyboard",
+        "price": 39
+      }
+    ]
+  },
+  {
+    "order_id": 190,
+    "customer_name": "Elena",
+    "order_date": "2025-05-01",
+    "items": [
+      {
+        "product": "Webcam",
+        "price": 53
+      },
+      {
+        "product": "External SSD",
+        "price": 97
+      }
+    ]
+  },
+  {
+    "order_id": 191,
+    "customer_name": "Carla",
+    "order_date": "2025-04-01",
+    "items": [
+      {
+        "product": "Monitor",
+        "price": 515
+      },
+      {
+        "product": "Keyboard",
+        "price": 105
+      },
+      {
+        "product": "Phone Stand",
+        "price": 25
+      }
+    ]
+  },
+  {
+    "order_id": 192,
+    "customer_name": "Katya",
+    "order_date": "2025-03-19",
+    "items": [
+      {
+        "product": "External SSD",
+        "price": 172
+      },
+      {
+        "product": "Desk Lamp",
+        "price": 24
+      },
+      {
+        "product": "Webcam",
+        "price": 100
+      },
+      {
+        "product": "USB Hub",
+        "price": 43
+      }
+    ]
+  },
+  {
+    "order_id": 193,
+    "customer_name": "Carla",
+    "order_date": "2025-06-08",
+    "items": [
+      {
+        "product": "Headphones",
+        "price": 266
+      },
+      {
+        "product": "Laptop",
+        "price": 1262
+      },
+      {
+        "product": "Webcam",
+        "price": 44
+      }
+    ]
+  },
+  {
+    "order_id": 194,
+    "customer_name": "Jamal",
+    "order_date": "2025-02-09",
+    "items": [
+      {
+        "product": "Webcam",
+        "price": 122
+      }
+    ]
+  },
+  {
+    "order_id": 195,
+    "customer_name": "Maya",
+    "order_date": "2025-08-25",
+    "items": [
+      {
+        "product": "External SSD",
+        "price": 208
+      }
+    ]
+  },
+  {
+    "order_id": 196,
+    "customer_name": "Grace",
+    "order_date": "2025-06-14",
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "price": 58
+      }
+    ]
+  },
+  {
+    "order_id": 197,
+    "customer_name": "David",
+    "order_date": "2025-06-25",
+    "items": [
+      {
+        "product": "Phone Stand",
+        "price": 32
+      },
+      {
+        "product": "Keyboard",
+        "price": 35
+      },
+      {
+        "product": "Laptop",
+        "price": 1316
+      },
+      {
+        "product": "Monitor",
+        "price": 450
+      }
+    ]
+  },
+  {
+    "order_id": 198,
+    "customer_name": "Olivia",
+    "order_date": "2025-08-13",
+    "items": [
+      {
+        "product": "Laptop",
+        "price": 1336
+      },
+      {
+        "product": "Monitor",
+        "price": 387
+      }
+    ]
+  },
+  {
+    "order_id": 199,
+    "customer_name": "Jamal",
+    "order_date": "2025-07-18",
+    "items": [
+      {
+        "product": "Webcam",
+        "price": 92
+      },
+      {
+        "product": "External SSD",
+        "price": 146
+      }
+    ]
+  },
+  {
+    "order_id": 200,
+    "customer_name": "Carla",
+    "order_date": "2025-06-18",
+    "items": [
+      {
+        "product": "Webcam",
+        "price": 52
+      }
+    ]
+  }
 ]

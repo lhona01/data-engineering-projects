@@ -1,5 +1,7 @@
 import pandas as pd
 import json
+import ijson
+from itertools import islice
 from sqlalchemy import create_engine
 from dotenv import load_dotenv
 import os
@@ -12,6 +14,12 @@ BASE_DIR = os.path.dirname(SCRIPT_DIR)
 def load_config():
     with open(os.path.join(SCRIPT_DIR, "config.yaml")) as f:
         return yaml.safe_load(f)
+
+def stream_batches(path, size=100):
+    with open(path, "rb") as f:
+        records = ijson.items(f, "item", use_float=True)
+        while batch := list(islice(records, size)):
+            yield batch
 
 def extract_data(file_path):
     with open(file_path, 'r') as f:
@@ -49,19 +57,19 @@ def load_data(orders_df, items_df, config):
 def run_pipeline():
     load_dotenv()
     config = load_config()
-    data = extract_data(os.path.join(BASE_DIR, config["source"]["json_path"]))
-    orders_df, items_df = transform_data(data)
 
-    rules = load_rules(os.path.join(SCRIPT_DIR, config["validation"]["orders_rule"]))
-    accepted_orders, rejected_orders = validate_data(orders_df, rules)
-    rejected_orders.to_csv(config["destination"]["orders_quarantine"])
+    for batch in stream_batches(os.path.join(BASE_DIR, config["source"]["json_path"])):
+        orders_df, items_df = transform_data(batch)
 
-    rules = load_rules(os.path.join(SCRIPT_DIR, config["validation"]["items_rule"]))
-    accepted_items, rejected_items = validate_data(items_df, rules)
-    rejected_items.to_csv(config["destination"]["items_quarantine"])
+        rules = load_rules(os.path.join(SCRIPT_DIR, config["validation"]["orders_rule"]))
+        accepted_orders, rejected_orders = validate_data(orders_df, rules)
+        rejected_orders.to_csv(os.path.join(BASE_DIR, config["destination"]["orders_quarantine"]))
 
-    load_data(accepted_orders, accepted_items, config)
-    print("JSON pipeline executed successfully")
+        rules = load_rules(os.path.join(SCRIPT_DIR, config["validation"]["items_rule"]))
+        accepted_items, rejected_items = validate_data(items_df, rules)
+        rejected_items.to_csv(os.path.join(BASE_DIR, config["destination"]["items_quarantine"]))
+
+        load_data(accepted_orders, accepted_items, config)
 
 if __name__ == "__main__":
     run_pipeline()
